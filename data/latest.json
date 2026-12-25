@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:30+00:00",
+  "generated_at": "2026-12-25T14:30+00:00",
   "agents": {
     "fed": {
       "text": "At Any Rate (JPM) · Global Rates: DM inflation markets under higher real rates\nComposite +0.75 · Leaning Hawkish\n101 episodes scored to date",
@@ -7,18 +7,18 @@
       "cadence_hours": 168
     },
     "sentiment": {
-      "text": "Signal FOLLOW_INST (MODERATE confidence)\nDivergence -0.3538 · retail 0.276 vs institutional 0.630\nVIX 15.57 · Fear & Greed 52 · 35 headlines scored with FinBERT · 6 sources OK",
-      "ts": "2026-12-24T19:00+00:00",
+      "text": "Signal NEUTRAL (LOW confidence)\nDivergence -0.3455 · retail 0.296 vs institutional 0.642\nVIX 14.82 · Fear & Greed 54 · 24 headlines scored with FinBERT · 6 sources OK",
+      "ts": "2026-12-25T19:00+00:00",
       "cadence_hours": 72
     },
     "investors": {
       "text": "Situational Awareness LP · Q3 2026 13F · 5 stock positions · top SHAZ 82.7%, CLEANS 7.3%, IREN 4.1%\nBerkshire Hathaway · Q3 2026 13F · 30 stock positions · top AAPL 25.0%, AXP 15.2%, KO 11.3%",
-      "ts": "2026-12-25T00:05+00:00",
+      "ts": "2026-12-25T13:05+00:00",
       "cadence_hours": 24
     },
     "xmarket": {
       "text": "🚨 HIGH · @realDonaldTrump/truthsocial · $BA · EVS -1.0\nLatest alert Dec 23, 16:02 · 196 alerts sent since Apr 2026",
-      "ts": "2026-12-25T02:22+00:00",
+      "ts": "2026-12-25T14:22+00:00",
       "cadence_hours": 24
     },
     "predict": {
@@ -28,7 +28,7 @@
     },
     "pelosi": {
       "text": "Latest PTR #20037991 · 1/1 trades parsed\n60-day window 2026-10-15 to 2026-12-14 · 2 trades charted · complete",
-      "ts": "2026-12-25T01:15+00:00",
+      "ts": "2026-12-25T13:15+00:00",
       "cadence_hours": 24
     }
   }
